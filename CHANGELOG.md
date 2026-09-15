@@ -2,6 +2,16 @@
 
 Material changes to paymentprocessor.dev are recorded here using calendar dates.
 
+## 2026-09-15
+
+### Changed
+
+- Documented Mollie’s completed acquisition of GoCardless (2026-09-01) in company intelligence: ownership note, leadership context (Koen Köppen leads the group; GoCardless continues as “GoCardless, a Mollie company”), close event, and first-party sources. GoCardless stays out of the published provider catalog. Added a brief evidence-led note to the Mollie profile summary.
+- Noted Stripe Managed Payments’ 2026-09-03 changelog API support for `payment_intent_data.setup_future_usage` / `payment_method_options.*.setup_future_usage` on Managed Payments Checkout Sessions. Tax-country first-party contradiction (“75+” / “more than 75” vs “more than 80”) remains labeled.
+- Updated the Dodo Metabase security record with MediaNama’s 2026-09-01 dark-web listing report as a disputed third-party contradiction of Dodo’s claim that API keys and credentials were untouched; Dodo’s first-party disclosure stays primary. No new catalog-provider platform cyber incidents after 2026-09-01. Skipped August 2026 Stripe merchant API-key dump coverage as merchant credential exposure (Stripe platform not compromised), outside inclusion scope.
+- Refreshed overdue company-intelligence review dates for private records after a first-party recheck; no new material funding or earnings disclosures beyond the Mollie×GoCardless close. Public companies (PayPal, Braintree parent, Adyen, Block) rechecked with no new material filings since 2026-09-01; review dates rolled forward.
+- Bumped lastReviewed / source review dates and calculator reviewedOn across the published provider catalog after the 2026-09-15 pricing recheck; modeled percentages and fixed fees are unchanged.
+
 ## 2026-09-01
 
 ### Changed

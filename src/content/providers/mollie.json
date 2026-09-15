@@ -5,7 +5,7 @@
   "serviceModel": "payment-service-provider",
   "legalSeller": "merchant",
   "stage": "established",
-  "summary": "A European payment service provider for cards, bank methods, wallets, hosted checkout, recurring payments, and platform payments.",
+  "summary": "A European payment service provider for cards, bank methods, wallets, hosted checkout, recurring payments, and platform payments. Mollie completed its acquisition of GoCardless on 2026-09-01; GoCardless continues as \"GoCardless, a Mollie company,\" and Mollie remains a direct-payment seller model for merchants.",
   "pricing": {
     "kind": "country-method-based",
     "headline": "Public per-method pricing with country-specific rates; volume and IC++ pricing are available.",
@@ -69,20 +69,26 @@
     "Your business is outside supported seller regions",
     "You want an MoR"
   ],
-  "lastReviewed": "2026-09-01",
-  "nextReview": "2026-11-30",
+  "lastReviewed": "2026-09-15",
+  "nextReview": "2026-12-14",
   "sources": [
     {
       "id": "pricing",
       "label": "Mollie pricing",
       "url": "https://www.mollie.com/pricing",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-09-15"
     },
     {
       "id": "countries",
       "label": "Mollie seller-country availability",
       "url": "https://help.mollie.com/hc/en-gb/articles/115002116105-Can-I-use-Mollies-services-in-my-country",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-09-15"
+    },
+    {
+      "id": "gocardless-close",
+      "label": "Mollie completes GoCardless acquisition",
+      "url": "https://www.mollie.com/news/mollie-and-gocardless",
+      "reviewedOn": "2026-09-15"
     }
   ]
 }

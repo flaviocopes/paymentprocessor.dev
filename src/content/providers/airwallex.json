@@ -70,26 +70,26 @@
     "You need a Merchant of Record",
     "Your entity or primary market is unsupported"
   ],
-  "lastReviewed": "2026-09-01",
-  "nextReview": "2026-11-01",
+  "lastReviewed": "2026-09-15",
+  "nextReview": "2026-11-15",
   "sources": [
     {
       "id": "pricing",
       "label": "Airwallex US pricing",
       "url": "https://www.airwallex.com/en-us/pricing",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-09-15"
     },
     {
       "id": "payments",
       "label": "Airwallex online payments",
       "url": "https://www.airwallex.com/en-us/payments",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-09-15"
     },
     {
       "id": "fees",
       "label": "Airwallex payment fee models",
       "url": "https://www.airwallex.com/docs/payments/about-airwallex-payments/fees-and-pricing-models",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-09-15"
     }
   ]
 }

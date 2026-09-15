@@ -70,20 +70,20 @@
     "You want instant universal self-service",
     "You want the provider to become legal seller"
   ],
-  "lastReviewed": "2026-09-01",
-  "nextReview": "2026-11-30",
+  "lastReviewed": "2026-09-15",
+  "nextReview": "2026-12-14",
   "sources": [
     {
       "id": "pricing",
       "label": "PayPal Braintree fees",
       "url": "https://www.paypal.com/us/enterprise/paypal-braintree-fees",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-09-15"
     },
     {
       "id": "docs",
       "label": "Braintree developer documentation",
       "url": "https://developer.paypal.com/braintree/docs/start/overview",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-09-15"
     }
   ]
 }

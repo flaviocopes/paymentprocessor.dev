@@ -69,20 +69,20 @@
     "You want a Merchant of Record",
     "You need one uniform global fee and integration surface"
   ],
-  "lastReviewed": "2026-09-01",
-  "nextReview": "2026-11-30",
+  "lastReviewed": "2026-09-15",
+  "nextReview": "2026-12-14",
   "sources": [
     {
       "id": "fees",
       "label": "PayPal business fees",
       "url": "https://www.paypal.com/us/business/paypal-business-fees",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-09-15"
     },
     {
       "id": "checkout",
       "label": "PayPal Checkout options",
       "url": "https://www.paypal.com/us/business/accept-payments/checkout",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-09-15"
     }
   ]
 }

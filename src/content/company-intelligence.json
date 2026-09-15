@@ -48,7 +48,7 @@
     },
     "financials": {
       "scope": "company",
-      "period": "2025\u20132026 company disclosures",
+      "period": "2025–2026 company disclosures",
       "headline": "Private-company operating metrics, not audited public accounts",
       "metrics": [
         {
@@ -80,26 +80,26 @@
         "label": "Announced $25M in financing from CIBC Innovation Banking and more than $300M in total financing."
       }
     ],
-    "lastReviewed": "2026-07-29",
-    "nextReview": "2026-10-27",
+    "lastReviewed": "2026-09-15",
+    "nextReview": "2026-12-14",
     "sources": [
       {
         "id": "paddle-about",
         "label": "Paddle company and leadership page",
         "url": "https://www.paddle.com/about",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "paddle-funding-2025",
         "label": "Paddle $25M financing announcement",
         "url": "https://www.paddle.com/blog/paddle-raises-25m",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "paddle-ten-years",
         "label": "Paddle ten-year founder retrospective",
         "url": "https://www.paddle.com/blog/paddle-turns-10-learnings-from-the-last-decade",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       }
     ]
   },
@@ -118,13 +118,13 @@
     "headquarters": "Remote-first team across Europe",
     "leaders": [
       {
-        "name": "Birk Jernstr\u00f6m",
+        "name": "Birk Jernström",
         "title": "Founder",
-        "context": "Founder and principal public company voice at the July 2026 review."
+        "context": "Founder and principal public company voice at the September 2026 review."
       }
     ],
     "founders": [
-      "Birk Jernstr\u00f6m"
+      "Birk Jernström"
     ],
     "team": {
       "value": "Small remote team",
@@ -175,26 +175,26 @@
         "label": "Polar announced a $10M seed round led by Accel."
       }
     ],
-    "lastReviewed": "2026-07-29",
-    "nextReview": "2026-09-27",
+    "lastReviewed": "2026-09-15",
+    "nextReview": "2026-11-14",
     "sources": [
       {
         "id": "polar-seed",
         "label": "Polar $10M seed announcement",
         "url": "https://polar.sh/blog/polar-seed-announcement",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "polar-company",
         "label": "Polar company and investors page",
         "url": "https://polar.sh/company",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "polar-hello",
         "label": "Polar founder's first public project announcement",
         "url": "https://github.com/orgs/polarsource/discussions/391",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       }
     ]
   },
@@ -272,26 +272,26 @@
         "label": "LLR Partners joined Accel-KKR as a financial backer."
       }
     ],
-    "lastReviewed": "2026-07-29",
-    "nextReview": "2026-10-27",
+    "lastReviewed": "2026-09-15",
+    "nextReview": "2026-12-14",
     "sources": [
       {
         "id": "fastspring-history",
         "label": "FastSpring twentieth-anniversary company history",
         "url": "https://fastspring.com/blog/what-it-takes-to-build-an-enduring-business-celebrating-20-years-of-fastspring/",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "fastspring-llr",
         "label": "LLR Partners strategic investment announcement",
         "url": "https://www.llrpartners.com/fastspring-secures-strategic-investment-from-llr-partners/",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "fastspring-akk",
         "label": "Accel-KKR majority investment announcement",
         "url": "https://www.accel-kkr.com/fastspring-receives-majority-equity-investment-from-accel-kkr/",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       }
     ]
   },
@@ -379,26 +379,26 @@
         "label": "Ershad Kunnakkadan became CEO; Sahil Lavingia moved to chairman."
       }
     ],
-    "lastReviewed": "2026-07-29",
-    "nextReview": "2026-09-27",
+    "lastReviewed": "2026-09-15",
+    "nextReview": "2026-11-14",
     "sources": [
       {
         "id": "gumroad-2026",
         "label": "Gumroad 2026 CEO and company update",
         "url": "https://gumroad.com/blog/p/what-we-shipped-what-s-next-and-our-2026-annual-meeting",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "gumroad-history",
         "label": "Gumroad company origin story",
         "url": "https://gumroad.com/blog/p/a-walk-down-gumroad-how-it-started",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "gumroad-republic",
         "label": "Gumroad Republic crowdfunding record",
         "url": "https://republic.com/gumroad-march-2021",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       }
     ]
   },
@@ -476,26 +476,26 @@
         "label": "Stripe acquired Lemon Squeezy for an undisclosed amount."
       }
     ],
-    "lastReviewed": "2026-07-29",
-    "nextReview": "2026-09-27",
+    "lastReviewed": "2026-09-15",
+    "nextReview": "2026-11-14",
     "sources": [
       {
         "id": "lemon-acquisition",
         "label": "Lemon Squeezy Stripe acquisition announcement",
         "url": "https://www.lemonsqueezy.com/blog/stripe-acquires-lemon-squeezy",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "lemon-launch",
         "label": "Lemon Squeezy launch announcement",
         "url": "https://www.lemonsqueezy.com/blog/easy-peasy-lemon-squeezy",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "stripe-company",
         "label": "Stripe company and leadership information",
         "url": "https://stripe.com/newsroom/information",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       }
     ]
   },
@@ -517,12 +517,12 @@
       {
         "name": "Patrick Collison",
         "title": "Cofounder and Chief Executive Officer",
-        "context": "Current CEO at the July 2026 review."
+        "context": "Current CEO at the September 2026 review."
       },
       {
         "name": "John Collison",
         "title": "Cofounder and President",
-        "context": "Current president at the July 2026 review."
+        "context": "Current president at the September 2026 review."
       }
     ],
     "founders": [
@@ -583,20 +583,20 @@
         "label": "Stripe announced a $159B employee tender valuation and 2025 operating metrics."
       }
     ],
-    "lastReviewed": "2026-07-29",
-    "nextReview": "2026-09-27",
+    "lastReviewed": "2026-09-15",
+    "nextReview": "2026-11-14",
     "sources": [
       {
         "id": "stripe-2025",
         "label": "Stripe 2025 annual update and tender announcement",
         "url": "https://stripe.com/newsroom/news/stripe-2025-update",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "stripe-info",
         "label": "Stripe company and leadership information",
         "url": "https://stripe.com/newsroom/information",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       }
     ]
   },
@@ -690,26 +690,26 @@
         "label": "PayPal reported second-quarter 2026 results."
       }
     ],
-    "lastReviewed": "2026-09-01",
-    "nextReview": "2026-10-27",
+    "lastReviewed": "2026-09-15",
+    "nextReview": "2026-11-10",
     "sources": [
       {
         "id": "paypal-ceo",
         "label": "PayPal Enrique Lores CEO appointment",
         "url": "https://investor.pypl.com/news-and-events/news-details/2026/PayPal-Appoints-Enrique-Lores-as-Chief-Executive-Officer-and-David-W--Dorman-as-Independent-Board-Chair/default.aspx",
-        "reviewedOn": "2026-09-01"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "paypal-2q-2026-newsroom",
         "label": "PayPal reports second-quarter 2026 results",
         "url": "https://newsroom.paypal-corp.com/2026-07-28-PayPal-Reports-Second-Quarter-2026-Results",
-        "reviewedOn": "2026-09-01"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "paypal-2q-2026-sec",
         "label": "PayPal 2Q 2026 earnings release filed with the SEC",
         "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000080/pypl2q-26earningsrelease.htm",
-        "reviewedOn": "2026-09-01"
+        "reviewedOn": "2026-09-15"
       }
     ]
   },
@@ -781,26 +781,26 @@
         "label": "eBay completed the Braintree acquisition for PayPal for approximately $800M."
       }
     ],
-    "lastReviewed": "2026-09-01",
-    "nextReview": "2026-10-27",
+    "lastReviewed": "2026-09-15",
+    "nextReview": "2026-11-10",
     "sources": [
       {
         "id": "braintree-acquisition",
         "label": "eBay Braintree acquisition completion",
         "url": "https://investors.ebayinc.com/investor-news/press-release-details/2013/EBay-Inc-Completes-Acquisition-of-Global-Payments-Innovator-Braintree/default.aspx",
-        "reviewedOn": "2026-09-01"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "paypal-ceo",
         "label": "PayPal 2026 CEO appointment",
         "url": "https://investor.pypl.com/news-and-events/news-details/2026/PayPal-Appoints-Enrique-Lores-as-Chief-Executive-Officer-and-David-W--Dorman-as-Independent-Board-Chair/default.aspx",
-        "reviewedOn": "2026-09-01"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "paypal-2q-2026-sec",
         "label": "PayPal 2Q 2026 earnings release filed with the SEC",
         "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000080/pypl2q-26earningsrelease.htm",
-        "reviewedOn": "2026-09-01"
+        "reviewedOn": "2026-09-15"
       }
     ]
   },
@@ -847,11 +847,11 @@
     "financials": {
       "scope": "company",
       "period": "First half 2026",
-      "headline": "\u20ac1.30B net revenue and \u20ac641.5M EBITDA",
+      "headline": "€1.30B net revenue and €641.5M EBITDA",
       "metrics": [
         {
           "label": "Net revenue",
-          "value": "\u20ac1,302.9M"
+          "value": "€1,302.9M"
         },
         {
           "label": "Net revenue growth",
@@ -859,18 +859,18 @@
         },
         {
           "label": "Processed volume",
-          "value": "\u20ac803.8B"
+          "value": "€803.8B"
         },
         {
           "label": "EBITDA",
-          "value": "\u20ac641.5M"
+          "value": "€641.5M"
         },
         {
           "label": "EBITDA margin",
           "value": "49% (50% excluding one-time transaction costs)"
         }
       ],
-      "note": "Adyen H1 2026 figures from the August 13, 2026 release. Net revenue growth of 21\u201323% for FY 2026 is guidance only and is not treated as a realized metric here. Net revenue and EBITDA are non-IFRS measures as explained in Adyen's statements."
+      "note": "Adyen H1 2026 figures from the August 13, 2026 release. Net revenue growth of 21–23% for FY 2026 is guidance only and is not treated as a realized metric here. Net revenue and EBITDA are non-IFRS measures as explained in Adyen's statements."
     },
     "events": [
       {
@@ -898,26 +898,26 @@
         "label": "Hwa Tsao became interim CFO after Ethan Tandowsky left on August 31, 2026."
       }
     ],
-    "lastReviewed": "2026-09-01",
-    "nextReview": "2026-09-30",
+    "lastReviewed": "2026-09-15",
+    "nextReview": "2026-10-15",
     "sources": [
       {
         "id": "adyen-h1-2026",
         "label": "Adyen H1 2026 financial results",
         "url": "https://www.adyen.com/press-and-media/adyen-publishes-h1-2026-financial-results-3wjne",
-        "reviewedOn": "2026-09-01"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "adyen-acquisitions-leadership",
         "label": "Adyen closes Talon.One and Orb; leadership updates",
         "url": "https://www.adyen.com/press-and-media/adyen-closes-talonone-and-orb-acquisitions-announces-leadership-updates",
-        "reviewedOn": "2026-09-01"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "adyen-listing",
         "label": "Adyen listing and company history announcement",
         "url": "https://www.adyen.com/press-and-media/adyen-announces-intention-to-launch-an-offering-and-listing-of-its-shares-on-euronext-amsterdam/",
-        "reviewedOn": "2026-09-01"
+        "reviewedOn": "2026-09-15"
       }
     ]
   },
@@ -928,7 +928,7 @@
       "mollie"
     ],
     "entityType": "private",
-    "ownershipLabel": "Privately held, venture- and growth-equity-backed company",
+    "ownershipLabel": "Privately held, venture- and growth-equity-backed company; completed acquisition of GoCardless in September 2026",
     "parentCompany": null,
     "ticker": null,
     "founded": 2004,
@@ -936,9 +936,9 @@
     "headquarters": "Amsterdam, Netherlands",
     "leaders": [
       {
-        "name": "Koen K\u00f6ppen",
+        "name": "Koen Köppen",
         "title": "Chief Executive Officer",
-        "context": "Current CEO at the July 2026 review."
+        "context": "Leads the combined Mollie and GoCardless group after the September 2026 acquisition close."
       },
       {
         "name": "Vincent Toolan",
@@ -952,12 +952,12 @@
     "team": {
       "value": "About 1,000 people",
       "asOf": "2026-07-29",
-      "note": "Mollie reports a 1,000-strong team from more than 50 nationalities."
+      "note": "Mollie's pre-close company materials reported a 1,000-strong team from more than 50 nationalities; the September 2026 GoCardless close did not publish a combined headcount."
     },
     "funding": {
       "status": "venture-backed",
       "headline": "$940M+ total funding disclosed after the 2021 Series C",
-      "details": "A Blackstone Growth-led $800M Series C took total capital raised above $940M and valued Mollie at $6.5B at the time.",
+      "details": "A Blackstone Growth-led $800M Series C took total capital raised above $940M and valued Mollie at $6.5B at the time. The September 2026 GoCardless acquisition completed a previously announced combination; purchase consideration was not newly disclosed in the close announcement.",
       "investors": [
         "Blackstone Growth",
         "EQT Growth",
@@ -970,11 +970,11 @@
     "financials": {
       "scope": "company",
       "period": "Fiscal year 2025",
-      "headline": "\u20ac147M net revenue before interest, up 29%",
+      "headline": "€147M net revenue before interest, up 29%",
       "metrics": [
         {
           "label": "Net revenue before interest",
-          "value": "\u20ac147M"
+          "value": "€147M"
         },
         {
           "label": "Year-over-year growth",
@@ -987,9 +987,13 @@
         {
           "label": "Debt",
           "value": "None reported"
+        },
+        {
+          "label": "Combined businesses (close announcement)",
+          "value": "350,000+ businesses across 30+ markets"
         }
       ],
-      "note": "Mollie's company announcement gives selected results, not a complete public-company-style income statement, balance sheet, and cash-flow statement."
+      "note": "Mollie's selected 2025 results pre-date the GoCardless close. The September 2026 announcement restated Mollie's €147M 2025 net revenue and EBITDA profitability in 2024, and said GoCardless recorded its first EBITDA-positive quarter in summer 2025; it is not a combined audited income statement."
     },
     "events": [
       {
@@ -1003,28 +1007,44 @@
       {
         "date": "2026-05",
         "label": "Published selected 2025 financial results."
+      },
+      {
+        "date": "2026-09-01",
+        "label": "Completed the acquisition of GoCardless; GoCardless continues as \"GoCardless, a Mollie company\" under co-founder Hiroki Takeuchi, with Koen Köppen leading the group."
       }
     ],
-    "lastReviewed": "2026-07-29",
-    "nextReview": "2026-09-27",
+    "lastReviewed": "2026-09-15",
+    "nextReview": "2026-11-14",
     "sources": [
+      {
+        "id": "mollie-gocardless-close",
+        "label": "Mollie completes GoCardless acquisition",
+        "url": "https://www.mollie.com/news/mollie-and-gocardless",
+        "reviewedOn": "2026-09-15"
+      },
+      {
+        "id": "gocardless-mollie-close",
+        "label": "GoCardless announcement of Mollie combination",
+        "url": "https://gocardless.com/blog/mollie-and-gocardless-combine",
+        "reviewedOn": "2026-09-15"
+      },
       {
         "id": "mollie-about",
         "label": "Mollie company and team page",
         "url": "https://www.mollie.com/about",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "mollie-2025",
         "label": "Mollie 2025 financial results",
         "url": "https://www.mollie.com/news/2025-net-revenue-growth",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "mollie-series-c",
         "label": "Mollie Series C announcement",
         "url": "https://www.mollie.com/news/mollie-series-c",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       }
     ]
   },
@@ -1118,32 +1138,32 @@
         "label": "Block announced second-quarter 2026 results."
       }
     ],
-    "lastReviewed": "2026-09-01",
-    "nextReview": "2026-11-03",
+    "lastReviewed": "2026-09-15",
+    "nextReview": "2026-11-17",
     "sources": [
       {
         "id": "block-q2-2026-ir",
         "label": "Block announces second-quarter 2026 results",
         "url": "https://investors.block.xyz/investor-news/news-details/2026/Block-Announces-Second-Quarter-2026-Results/default.aspx",
-        "reviewedOn": "2026-09-01"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "block-q2-2026-letter",
         "label": "Block Q2 2026 shareholder letter",
         "url": "https://s29.q4cdn.com/628966176/files/doc_financials/2026/q2/Q2-2026-Shareholder-Letter.pdf",
-        "reviewedOn": "2026-09-01"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "block-q2-2026-10q",
         "label": "Block Form 10-Q for quarter ended June 30, 2026",
         "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026053368/xyz-20260630.htm",
-        "reviewedOn": "2026-09-01"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "block-leadership",
         "label": "Block executive leadership",
         "url": "https://investors.block.xyz/governance/leadership/default.aspx",
-        "reviewedOn": "2026-09-01"
+        "reviewedOn": "2026-09-15"
       }
     ]
   },
@@ -1221,26 +1241,26 @@
         "label": "Announced a $1.1M pre-seed financing round."
       }
     ],
-    "lastReviewed": "2026-07-29",
-    "nextReview": "2026-09-28",
+    "lastReviewed": "2026-09-15",
+    "nextReview": "2026-11-15",
     "sources": [
       {
         "id": "dodo-funding",
         "label": "Dodo Payments pre-seed announcement",
         "url": "https://dodopayments.com/blogs/dodo-payments-raises-1-1m-to-simplify-global-payments",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "dodo-company",
         "label": "Dodo Payments company website",
         "url": "https://dodopayments.com/",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "dodo-docs",
         "label": "Dodo Payments product documentation",
         "url": "https://docs.dodopayments.com/introduction",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       }
     ]
   },
@@ -1316,26 +1336,26 @@
         "label": "The company expanded its Merchant of Record billing and growth feature set."
       }
     ],
-    "lastReviewed": "2026-07-29",
-    "nextReview": "2026-09-28",
+    "lastReviewed": "2026-09-15",
+    "nextReview": "2026-11-15",
     "sources": [
       {
         "id": "creem-about",
         "label": "Creem company and team",
         "url": "https://www.creem.io/about",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "creem-docs",
         "label": "Creem Merchant of Record documentation",
         "url": "https://docs.creem.io/merchant-of-record/what-is",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "creem-pricing",
         "label": "Creem fees and payouts",
         "url": "https://docs.creem.io/merchant-of-record/finance/payouts",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       }
     ]
   },
@@ -1425,26 +1445,26 @@
         "label": "Reported $1.8B total funding, an $11B valuation, and 2,300 employees."
       }
     ],
-    "lastReviewed": "2026-07-29",
-    "nextReview": "2026-09-28",
+    "lastReviewed": "2026-09-15",
+    "nextReview": "2026-11-15",
     "sources": [
       {
         "id": "airwallex-company",
         "label": "Airwallex company, scale, and funding",
         "url": "https://www.airwallex.com/en-us/who-we-are",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "airwallex-pricing",
         "label": "Airwallex US pricing",
         "url": "https://www.airwallex.com/en-us/pricing",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       },
       {
         "id": "airwallex-series-b",
         "label": "Airwallex Series B announcement",
         "url": "https://www.airwallex.com/global/newsroom/series-b-closing-80m",
-        "reviewedOn": "2026-07-29"
+        "reviewedOn": "2026-09-15"
       }
     ]
   }

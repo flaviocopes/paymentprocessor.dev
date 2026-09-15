@@ -29,6 +29,6 @@
     { "when": "You need Elements, platforms, physical goods, services, or maximum billing flexibility.", "choose": "stripe-payments", "reason": "Managed Payments eligibility and integration limits are material." },
     { "when": "Your business location or product category is outside documented Managed Payments eligibility.", "choose": "stripe-payments", "reason": "GA did not remove seller-location or digital-product gates." }
   ],
-  "lastReviewed": "2026-09-01",
+  "lastReviewed": "2026-09-15",
   "sources": ["https://stripe.com/pricing", "https://docs.stripe.com/payments/online-payments", "https://docs.stripe.com/billing/subscriptions/webhooks", "https://docs.stripe.com/payments/managed-payments", "https://docs.stripe.com/payments/managed-payments/how-it-works", "https://docs.stripe.com/payments/managed-payments/changelog", "https://docs.stripe.com/payments/managed-payments/eligibility", "https://docs.stripe.com/payments/managed-payments/set-up"]
 }
