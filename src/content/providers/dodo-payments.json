@@ -13,7 +13,7 @@
     "fixed": 0.4,
     "monthly": 0,
     "currency": "USD",
-    "assumptions": "Public marketing rate. Dodo's contractual pricing document still describes a different base rate, so sellers must confirm their signed terms. Refund, payout, PayPal, BNPL, and FX fees can also apply.",
+    "assumptions": "Public marketing rate is 4% + $0.40; Dodo's contractual MSA / terms still describe a different base of 5% + $0.50, so sellers must confirm signed terms. PayPal is paused for new transactions with no published ETA (docs FAQ and payment-methods), even though the pricing page may still list PayPal fees. Refund, payout, BNPL, and FX fees can also apply.",
     "sourceIds": [
       "pricing",
       "terms"
@@ -23,27 +23,27 @@
     "presentment": "USD, EUR, GBP, and INR are native; Adaptive Currency localizes checkout and accepts 80+ additional currencies.",
     "customerCharge": "The buyer is charged in the selected local billing currency. Without Adaptive Currency, checkout uses the product's native currency.",
     "settlement": "The seller has separate USD, EUR, GBP, and INR wallets; other Adaptive Currency payments convert into a supported settlement wallet.",
-    "buyerFx": "By default the buyer pays a visible 2\u20134% Adaptive Currency fee: 4% below $500, 3% at $500\u2013$1,500, and 2% above $1,500.",
-    "merchantFx": "The seller can absorb that same 2\u20134% instead. Non-USD payouts use standard FX, with a $5 fee below $1,000 and $25 for USD SWIFT payouts where applicable.",
-    "moneyPath": "buyer local currency \u2192 USD/EUR/GBP/INR wallet \u2192 payout currency",
+    "buyerFx": "By default the buyer pays a visible 2–4% Adaptive Currency fee: 4% below $500, 3% at $500–$1,500, and 2% above $1,500.",
+    "merchantFx": "The seller can absorb that same 2–4% instead. Non-USD payouts use standard FX, with a $5 fee below $1,000 and $25 for USD SWIFT payouts where applicable.",
+    "moneyPath": "buyer local currency → USD/EUR/GBP/INR wallet → payout currency",
     "marketExamples": [
       {
         "market": "us",
-        "path": "USD charge \u2192 USD wallet \u2192 USD payout",
+        "path": "USD charge → USD wallet → USD payout",
         "conversions": "0",
         "cost": "Use native USD pricing and a USD payout. Payout or transfer fees can still apply, but this example has no currency change."
       },
       {
         "market": "eu",
-        "path": "EUR charge \u2192 EUR wallet \u2192 EUR payout",
+        "path": "EUR charge → EUR wallet → EUR payout",
         "conversions": "0",
         "cost": "Use native EUR pricing and an EUR payout. Payout or transfer fees can still apply, but this example has no currency change."
       },
       {
         "market": "other",
-        "path": "CHF charge \u2192 supported wallet \u2192 CHF payout",
+        "path": "CHF charge → supported wallet → CHF payout",
         "conversions": "2",
-        "cost": "Adaptive Currency costs 2\u20134%, paid by the buyer by default or absorbed by the seller; standard payout FX can apply again."
+        "cost": "Adaptive Currency costs 2–4%, paid by the buyer by default or absorbed by the seller; standard payout FX can apply again."
       }
     ],
     "sourceIds": [
@@ -59,7 +59,7 @@
     "checkout": "Hosted checkout, payment links, embedded components, and developer APIs.",
     "subscriptions": "Recurring billing, trials, plan changes, usage-based billing, and customer self-service.",
     "invoicing": "Tax-aware receipts and billing records are included; confirm B2B invoice workflows for your markets.",
-    "paymentMethods": "Cards, wallets, BNPL, and supported local methods vary by market. Dodo currently says PayPal is paused for new transactions.",
+    "paymentMethods": "Cards, wallets, BNPL, and supported local methods vary by market. PayPal is paused for new transactions (no ETA); pricing may still list PayPal fees while docs FAQ and payment-methods say it is unavailable.",
     "payouts": "Net proceeds are paid to approved seller payout accounts after taxes, fees, refunds, and risk adjustments."
   },
   "responsibilities": [
@@ -91,8 +91,9 @@
   ],
   "limitations": [
     "Younger operating history than established MoRs",
-    "Official marketing and contractual pricing are not fully aligned",
-    "Eligibility, PayPal availability, and payout coverage require confirmation"
+    "Official marketing pricing (4% + $0.40) and contractual MSA pricing (5% + $0.50) are not aligned — confirm the signed rate",
+    "PayPal is paused for new transactions with no ETA, while the pricing page may still list PayPal fees",
+    "Eligibility and payout coverage require confirmation"
   ],
   "bestFor": [
     "Developer-led SaaS",
@@ -103,44 +104,56 @@
     "You require a decades-long operating history",
     "You need physical-goods support or guaranteed country coverage"
   ],
-  "lastReviewed": "2026-09-01",
-  "nextReview": "2026-11-30",
+  "lastReviewed": "2026-10-01",
+  "nextReview": "2026-12-30",
   "sources": [
     {
       "id": "pricing",
       "label": "Dodo Payments pricing",
       "url": "https://dodopayments.com/pricing",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "terms",
       "label": "Dodo Payments legal terms",
       "url": "https://dodopayments.com/legal/terms-of-use",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "mor",
       "label": "Dodo Merchant of Record documentation",
       "url": "https://docs.dodopayments.com/features/mor-introduction",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "docs",
       "label": "Dodo Payments documentation",
       "url": "https://docs.dodopayments.com/introduction",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "adaptive",
       "label": "Dodo Adaptive Currency and FX fees",
       "url": "https://docs.dodopayments.com/features/adaptive-currency",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "balances",
       "label": "Dodo multi-currency balances",
       "url": "https://docs.dodopayments.com/features/account-summary-payout-wallet",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
+    },
+    {
+      "id": "faq",
+      "label": "Dodo Payments FAQ (PayPal pause)",
+      "url": "https://docs.dodopayments.com/miscellaneous/faq",
+      "reviewedOn": "2026-10-01"
+    },
+    {
+      "id": "payment-methods",
+      "label": "Dodo Payments payment methods",
+      "url": "https://docs.dodopayments.com/features/payment-methods",
+      "reviewedOn": "2026-10-01"
     }
   ]
 }

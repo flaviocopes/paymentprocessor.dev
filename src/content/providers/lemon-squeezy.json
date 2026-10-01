@@ -26,23 +26,23 @@
     "settlement": "The seller's proceeds and payouts are USD; a non-USD bank payout is converted into the selected bank currency at payout time.",
     "buyerFx": "Lemon Squeezy says it adds no checkout conversion fee, but the buyer's bank may charge FX because the actual card charge is USD.",
     "merchantFx": "Non-US bank payouts cost 1%; a payout processor also converts USD to the selected bank currency. PayPal can add its own conversion or withdrawal fee.",
-    "moneyPath": "local display \u2192 USD customer charge \u2192 USD payout \u2192 bank currency",
+    "moneyPath": "local display → USD customer charge → USD payout → bank currency",
     "marketExamples": [
       {
         "market": "us",
-        "path": "USD charge \u2192 USD payout \u2192 USD bank",
+        "path": "USD charge → USD payout → USD bank",
         "conversions": "0",
         "cost": "The displayed, charged, payout, and bank currencies can all remain USD. Standard transaction fees still apply."
       },
       {
         "market": "eu",
-        "path": "EUR display \u2192 USD charge \u2192 USD payout \u2192 EUR bank",
+        "path": "EUR display → USD charge → USD payout → EUR bank",
         "conversions": "2",
         "cost": "The buyer's bank may convert the USD card charge; the seller then pays the 1% non-US payout fee plus payout-processor FX to EUR."
       },
       {
         "market": "other",
-        "path": "CHF display \u2192 USD charge \u2192 USD payout \u2192 CHF bank",
+        "path": "CHF display → USD charge → USD payout → CHF bank",
         "conversions": "2",
         "cost": "The buyer's bank may convert the USD card charge; the seller then pays the 1% non-US payout fee plus payout-processor FX to CHF."
       }
@@ -104,44 +104,44 @@
     "You need advanced B2B quoting",
     "You require full control of the merchant relationship"
   ],
-  "lastReviewed": "2026-09-01",
-  "nextReview": "2026-11-29",
+  "lastReviewed": "2026-10-01",
+  "nextReview": "2026-12-29",
   "sources": [
     {
       "id": "pricing",
       "label": "Lemon Squeezy pricing",
       "url": "https://www.lemonsqueezy.com/pricing",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "fees",
       "label": "Lemon Squeezy fee documentation",
       "url": "https://docs.lemonsqueezy.com/help/getting-started/fees",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "chargebacks",
       "label": "Lemon Squeezy refunds and chargebacks",
       "url": "https://docs.lemonsqueezy.com/help/payments/refunds-chargebacks",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "countries",
       "label": "Lemon Squeezy supported countries",
       "url": "https://docs.lemonsqueezy.com/help/getting-started/getting-paid",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "currencies",
       "label": "Lemon Squeezy currencies and USD processing",
       "url": "https://docs.lemonsqueezy.com/help/payments/currencies",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "direction-2026",
       "label": "Lemon Squeezy 2026 Update: Stripe Managed Payments",
       "url": "https://www.lemonsqueezy.com/blog/2026-update",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     }
   ]
 }

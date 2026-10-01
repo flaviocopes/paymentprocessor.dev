@@ -2,6 +2,18 @@
 
 Material changes to paymentprocessor.dev are recorded here using calendar dates.
 
+## 2026-10-01
+
+### Changed
+
+- Corrected Braintree Drop-in SDK deprecation and support dates to October 1, 2026 / October 1, 2027 (first-party docs; migrate to native Braintree JS/iOS/Android SDKs).
+- Documented Polar’s public paid-plan tiers (Pro, Growth, Scale) and Early Member grandfathering alongside Starter; kept the modeled calculator rate at Starter 5% + $0.50.
+- Clarified that Dodo Payments has paused PayPal for new transactions (no ETA) while the pricing page may still list PayPal fees, and reaffirmed the marketing 4% + $0.40 versus contractual MSA 5% + $0.50 contradiction; modeled rate unchanged.
+- Noted Gumroad local-currency buyer checkout (19 currencies as of 2026-09-03) and Mollie’s completed GoCardless acquisition (2026-09-01) without changing method-based pricing framing.
+- Refreshed company intelligence: Mollie/GoCardless and EEA expansion, Creem 2.0 with €5M seed (~€7M total), Airwallex Series H / annualized TPV labeling, Stripe OpenRouter agreement, FastSpring Funnel Audits; date-bumped Adyen, PayPal, Braintree, Block, Paddle, Lemon Squeezy, and Dodo.
+- Rechecked the security incident tracker through 2026-10-01: no new catalog-provider platform cyber incidents after 2026-09-01. Noted that September 2026 third-party dark-web scale claims about the Dodo Metabase incident remain unverified against first-party disclosure.
+- Bumped lastReviewed / source review dates and calculator reviewedOn across the published provider catalog after the 2026-10-01 editorial recheck; modeled percentages and fixed fees are unchanged.
+
 ## 2026-09-01
 
 ### Changed

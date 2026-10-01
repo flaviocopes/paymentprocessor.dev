@@ -25,23 +25,23 @@
     "settlement": "One balance currency can be USD, EUR, GBP, AUD, or CAD; bank payouts support a wider 13-currency list.",
     "buyerFx": "Normally none when the card currency matches the transaction currency; the buyer's issuer can still classify a purchase as cross-border.",
     "merchantFx": "Payment-to-balance FX is itemized but its margin is not published as one universal rate. A balance-to-payout mismatch can add up to 1.5%, plus possible SWIFT or bank fees.",
-    "moneyPath": "buyer currency \u2192 balance currency \u2192 payout currency",
+    "moneyPath": "buyer currency → balance currency → payout currency",
     "marketExamples": [
       {
         "market": "us",
-        "path": "USD charge \u2192 USD balance \u2192 USD payout",
+        "path": "USD charge → USD balance → USD payout",
         "conversions": "0",
         "cost": "Choose USD as the Paddle balance and payout currency. Standard transaction and payout fees remain."
       },
       {
         "market": "eu",
-        "path": "EUR charge \u2192 EUR balance \u2192 EUR payout",
+        "path": "EUR charge → EUR balance → EUR payout",
         "conversions": "0",
         "cost": "Choose EUR as the Paddle balance and payout currency. Standard transaction and payout fees remain."
       },
       {
         "market": "other",
-        "path": "CHF charge \u2192 EUR balance \u2192 CHF payout",
+        "path": "CHF charge → EUR balance → CHF payout",
         "conversions": "2",
         "cost": "Payment-to-balance FX is itemized at no universal public rate; balance-to-CHF payout can add up to 1.5%, plus bank fees."
       }
@@ -103,44 +103,44 @@
     "You sell physical goods or unsupported services",
     "You need to remain the seller on every buyer record"
   ],
-  "lastReviewed": "2026-09-01",
-  "nextReview": "2026-11-29",
+  "lastReviewed": "2026-10-01",
+  "nextReview": "2026-12-29",
   "sources": [
     {
       "id": "pricing",
       "label": "Paddle pricing",
       "url": "https://www.paddle.com/pricing",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "coverage",
       "label": "Paddle supported countries",
       "url": "https://developer.paddle.com/concepts/sell/supported-countries-locales/",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "terms",
       "label": "Paddle Master Services Agreement",
       "url": "https://www.paddle.com/legal/terms",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "currencies",
       "label": "Paddle supported currencies",
       "url": "https://developer.paddle.com/concepts/sell/supported-currencies/",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "payout-currency",
       "label": "Paddle local-currency payouts",
       "url": "https://www.paddle.com/help/manage/get-paid/can-i-be-paid-in-my-local-currency",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "payout-report",
       "label": "Paddle payout reconciliation fields",
       "url": "https://developer.paddle.com/build/reports/payout-reconciliation/",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     }
   ]
 }

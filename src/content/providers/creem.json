@@ -24,24 +24,24 @@
     "customerCharge": "Buyers are charged in the configured product or checkout currency; verify each required currency and payment method during onboarding.",
     "settlement": "Bank payouts are processed in the registered bank account's currency; USDC payouts on Polygon are also available.",
     "buyerFx": "Currency conversion is described as covered by the platform fee, but no separate customer FX markup or universal exchange-rate rule is published.",
-    "merchantFx": "If bank and charge currencies differ, a partner conversion fee applies at an unpublished rate, alongside the international payout fee of $7/\u20ac7 or 1%, whichever is higher.",
-    "moneyPath": "buyer charge currency \u2192 Creem balance \u2192 registered bank currency",
+    "merchantFx": "If bank and charge currencies differ, a partner conversion fee applies at an unpublished rate, alongside the international payout fee of $7/€7 or 1%, whichever is higher.",
+    "moneyPath": "buyer charge currency → Creem balance → registered bank currency",
     "marketExamples": [
       {
         "market": "us",
-        "path": "USD charge \u2192 Creem balance \u2192 USD bank",
+        "path": "USD charge → Creem balance → USD bank",
         "conversions": "not-disclosed",
         "cost": "Creem does not disclose whether this matched-currency route converts internally; conversion is described as covered by the platform fee."
       },
       {
         "market": "eu",
-        "path": "EUR charge \u2192 Creem balance \u2192 EUR bank",
+        "path": "EUR charge → Creem balance → EUR bank",
         "conversions": "not-disclosed",
         "cost": "Creem does not disclose whether this matched-currency route converts internally; conversion is described as covered by the platform fee."
       },
       {
         "market": "other",
-        "path": "CHF charge (verify) \u2192 Creem balance \u2192 CHF bank",
+        "path": "CHF charge (verify) → Creem balance → CHF bank",
         "conversions": "not-disclosed",
         "cost": "Creem does not publish a complete currency matrix or internal balance route. Verify CHF support and partner FX during onboarding."
       }
@@ -103,44 +103,44 @@
     "You require a mature enterprise service organization",
     "You cannot tolerate platform payout holds"
   ],
-  "lastReviewed": "2026-09-01",
-  "nextReview": "2026-10-31",
+  "lastReviewed": "2026-10-01",
+  "nextReview": "2026-11-30",
   "sources": [
     {
       "id": "payouts",
       "label": "Creem fees and payouts",
       "url": "https://docs.creem.io/merchant-of-record/finance/payouts",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "chargebacks",
       "label": "Creem refunds and chargebacks",
       "url": "https://docs.creem.io/merchant-of-record/finance/refunds-and-chargebacks",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "mor",
       "label": "Creem Merchant of Record documentation",
       "url": "https://docs.creem.io/merchant-of-record/what-is",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "about",
       "label": "Creem company and team",
       "url": "https://www.creem.io/about",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "payout-accounts",
       "label": "Creem payout account currencies",
       "url": "https://docs.creem.io/merchant-of-record/finance/payout-accounts",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "currency-pricing",
       "label": "Creem pricing and multi-currency claim",
       "url": "https://www.creem.io/pricing",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     }
   ]
 }

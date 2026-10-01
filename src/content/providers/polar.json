@@ -13,7 +13,7 @@
     "fixed": 0.5,
     "monthly": 0,
     "currency": "USD",
-    "assumptions": "Current Starter plan for organizations created on or after May 27, 2026. Payout and cross-border conversion costs are separate from transaction FX; legacy Early Member rates are grandfathered.",
+    "assumptions": "Modeled Starter plan for organizations created on or after May 27, 2026: free monthly, 5% + $0.50 per transaction. Public paid plans lower the variable rate: Pro $20/mo at 3.8% + $0.40; Growth $100/mo at 3.6% + $0.35; Scale $400/mo at 3.4% + $0.30. Early Member organizations created before May 27, 2026 keep free monthly, 4% + $0.40, plus 0.5% on subscriptions while they stay on that plan. Payout and cross-border conversion costs are separate from transaction FX.",
     "sourceIds": [
       "pricing"
     ]
@@ -24,23 +24,23 @@
     "settlement": "Every order is converted into a USD Polar balance; Stripe Connect can then pay that balance to the seller's connected account currency.",
     "buyerFx": "No separately published local-currency conversion markup; a 1.5% non-US-card fee is passed through to the seller instead.",
     "merchantFx": "This can be a two-conversion route: the order converts to USD, then a non-USD payout converts again. Only the payout conversion fee is explicit: 0.25% in the EU or up to 1% elsewhere, plus Stripe payout fees.",
-    "moneyPath": "buyer currency \u2192 USD balance \u2192 payout currency",
+    "moneyPath": "buyer currency → USD balance → payout currency",
     "marketExamples": [
       {
         "market": "us",
-        "path": "USD charge \u2192 USD balance \u2192 USD payout",
+        "path": "USD charge → USD balance → USD payout",
         "conversions": "0",
         "cost": "The currencies remain USD. Standard transaction and Stripe payout fees still apply."
       },
       {
         "market": "eu",
-        "path": "EUR charge \u2192 USD balance \u2192 EUR payout",
+        "path": "EUR charge → USD balance → EUR payout",
         "conversions": "2",
         "cost": "No separate first-conversion fee is published; EU payout FX is 0.25%, and the seller also absorbs Polar's non-US-card fee."
       },
       {
         "market": "other",
-        "path": "CHF charge \u2192 USD balance \u2192 CHF payout",
+        "path": "CHF charge → USD balance → CHF payout",
         "conversions": "2",
         "cost": "No separate first-conversion fee is published; payout FX outside the EU is up to 1%, plus the non-US-card and Stripe payout fees."
       }
@@ -102,38 +102,50 @@
     "You require a long enterprise operating history",
     "Your seller country or product is outside Polar policy"
   ],
-  "lastReviewed": "2026-09-01",
-  "nextReview": "2026-11-29",
+  "lastReviewed": "2026-10-01",
+  "nextReview": "2026-12-29",
   "sources": [
     {
       "id": "pricing",
       "label": "Polar pricing",
       "url": "https://polar.sh/resources/pricing",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "mor",
       "label": "Polar Merchant of Record documentation",
       "url": "https://polar.sh/docs/merchant-of-record/introduction",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "coverage",
       "label": "Polar supported countries",
       "url": "https://polar.sh/docs/merchant-of-record/supported-countries",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "currencies",
       "label": "Polar multi-currency product pricing",
       "url": "https://polar.sh/docs/features/products",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "balance",
       "label": "Polar balance and settlement currency",
       "url": "https://polar.sh/docs/features/finance/balance",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
+    },
+    {
+      "id": "fees-docs",
+      "label": "Polar Merchant of Record fees",
+      "url": "https://polar.sh/docs/merchant-of-record/fees",
+      "reviewedOn": "2026-10-01"
+    },
+    {
+      "id": "plans-blog",
+      "label": "Polar plans introduction",
+      "url": "https://polar.sh/blog/introducing-polar-plans",
+      "reviewedOn": "2026-10-01"
     }
   ]
 }

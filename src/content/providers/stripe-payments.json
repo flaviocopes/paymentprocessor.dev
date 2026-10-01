@@ -69,38 +69,38 @@
     "You want another company to be the legal seller",
     "Your business country is not supported"
   ],
-  "lastReviewed": "2026-09-01",
-  "nextReview": "2026-11-28",
+  "lastReviewed": "2026-10-01",
+  "nextReview": "2026-12-28",
   "sources": [
     {
       "id": "pricing",
       "label": "Stripe pricing",
       "url": "https://stripe.com/pricing",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "countries",
       "label": "Stripe global availability",
       "url": "https://stripe.com/global",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "methods",
       "label": "Stripe payment-method pricing",
       "url": "https://stripe.com/pricing/local-payment-methods",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "link",
       "label": "Stripe Link documentation",
       "url": "https://docs.stripe.com/payments/link",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "link-study",
       "label": "Stripe checkout conversion study",
       "url": "https://stripe.com/newsroom/news/payments-revenue-uplift",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     }
   ]
 }

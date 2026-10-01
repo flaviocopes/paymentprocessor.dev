@@ -5,7 +5,7 @@
   "serviceModel": "payment-service-provider",
   "legalSeller": "merchant",
   "stage": "established",
-  "summary": "A European payment service provider for cards, bank methods, wallets, hosted checkout, recurring payments, and platform payments.",
+  "summary": "A European payment service provider for cards, bank methods, wallets, hosted checkout, recurring payments, and platform payments. GoCardless is now a Mollie company (acquisition completed 2026-09-01); Mollie says existing customer pricing and contracts are unchanged.",
   "pricing": {
     "kind": "country-method-based",
     "headline": "Public per-method pricing with country-specific rates; volume and IC++ pricing are available.",
@@ -18,7 +18,7 @@
       "pricing"
     ]
   },
-  "sellerCoverage": "Mollie supports businesses in the EEA, Switzerland, and the United Kingdom, with additional eligibility conditions in some countries.",
+  "sellerCoverage": "Mollie supports businesses in the EEA, Switzerland, and the United Kingdom, with additional eligibility conditions in some countries. The completed GoCardless acquisition expands Mollie's European footprint without changing method-based pricing for existing Mollie customers.",
   "buyerCoverage": "International buyer payment coverage depends on the enabled method, currency, and merchant location.",
   "products": "Eligible European commerce, SaaS, subscriptions, platforms, and in-person businesses.",
   "features": {
@@ -69,20 +69,26 @@
     "Your business is outside supported seller regions",
     "You want an MoR"
   ],
-  "lastReviewed": "2026-09-01",
-  "nextReview": "2026-11-30",
+  "lastReviewed": "2026-10-01",
+  "nextReview": "2026-12-30",
   "sources": [
     {
       "id": "pricing",
       "label": "Mollie pricing",
       "url": "https://www.mollie.com/pricing",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "countries",
       "label": "Mollie seller-country availability",
       "url": "https://help.mollie.com/hc/en-gb/articles/115002116105-Can-I-use-Mollies-services-in-my-country",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
+    },
+    {
+      "id": "gocardless",
+      "label": "Mollie and GoCardless acquisition completion",
+      "url": "https://www.mollie.com/news/mollie-and-gocardless",
+      "reviewedOn": "2026-10-01"
     }
   ]
 }

@@ -14,7 +14,9 @@
     "monthly": 0,
     "currency": "USD",
     "assumptions": "Illustrative US domestic-card total: 3.5% MoR fee plus 2.9% + $0.30 Payments fee. Stripe Billing adds 0.7% on pay-as-you-go subscriptions; disputes, other methods, international cards, and FX can add costs.",
-    "sourceIds": ["pricing"]
+    "sourceIds": [
+      "pricing"
+    ]
   },
   "currencySupport": {
     "presentment": "Adaptive Pricing is enabled by default and offers localized prices in more than 150 countries; manually defined currency prices can override it.",
@@ -24,11 +26,30 @@
     "merchantFx": "Stripe says the seller pays 0% for Adaptive Pricing and no separate currency-conversion fee when it is enabled; normal processing and cross-border fees still apply.",
     "moneyPath": "buyer local currency → integration/settlement currency → bank payout",
     "marketExamples": [
-      { "market": "us", "path": "USD charge → USD settlement → USD bank", "conversions": "0", "cost": "With integration, settlement, and bank currencies aligned in USD, there is no FX in this example." },
-      { "market": "eu", "path": "EUR charge → EUR settlement → EUR bank", "conversions": "0", "cost": "With integration, settlement, and bank currencies aligned in EUR, there is no FX in this example." },
-      { "market": "other", "path": "CHF charge → CHF settlement → CHF bank", "conversions": "0", "cost": "With integration, settlement, and bank currencies aligned in CHF, there is no FX in this example; Adaptive Pricing markup applies when Stripe localizes from another integration currency." }
+      {
+        "market": "us",
+        "path": "USD charge → USD settlement → USD bank",
+        "conversions": "0",
+        "cost": "With integration, settlement, and bank currencies aligned in USD, there is no FX in this example."
+      },
+      {
+        "market": "eu",
+        "path": "EUR charge → EUR settlement → EUR bank",
+        "conversions": "0",
+        "cost": "With integration, settlement, and bank currencies aligned in EUR, there is no FX in this example."
+      },
+      {
+        "market": "other",
+        "path": "CHF charge → CHF settlement → CHF bank",
+        "conversions": "0",
+        "cost": "With integration, settlement, and bank currencies aligned in CHF, there is no FX in this example; Adaptive Pricing markup applies when Stripe localizes from another integration currency."
+      }
     ],
-    "sourceIds": ["how", "adaptive", "managed-pricing"]
+    "sourceIds": [
+      "how",
+      "adaptive",
+      "managed-pricing"
+    ]
   },
   "sellerCoverage": "Generally available to businesses in Stripe's documented supported business locations (39 countries as of the April 22, 2026 GA changelog, including Australia). Eligibility still depends on business type, geography, and an eligibility review.",
   "buyerCoverage": "Global buyer coverage excludes Stripe's documented restricted countries and varies by payment method. Docs describe indirect-tax compliance in more than 80 countries; some Stripe pricing copy still says 75+ or more than 75 — keep both figures as a labeled first-party contradiction until Stripe aligns them.",
@@ -41,24 +62,90 @@
     "payouts": "Funds settle through the connected Stripe account subject to Stripe payout timing."
   },
   "responsibilities": [
-    { "area": "Indirect-tax compliance and remittance", "owner": "provider", "note": "Stripe assumes the documented responsibilities for eligible Managed Payments transactions and supported markets, not every tax obligation everywhere." },
-    { "area": "Fraud, disputes, and transaction support", "owner": "provider", "note": "Stripe and Link manage these transaction-level responsibilities." },
-    { "area": "Product support", "owner": "merchant", "note": "The business retains product-level customer support." },
-    { "area": "Data deletion response", "owner": "shared", "note": "Stripe can cancel subscriptions and delete related Stripe objects after a qualifying buyer request." }
+    {
+      "area": "Indirect-tax compliance and remittance",
+      "owner": "provider",
+      "note": "Stripe assumes the documented responsibilities for eligible Managed Payments transactions and supported markets, not every tax obligation everywhere."
+    },
+    {
+      "area": "Fraud, disputes, and transaction support",
+      "owner": "provider",
+      "note": "Stripe and Link manage these transaction-level responsibilities."
+    },
+    {
+      "area": "Product support",
+      "owner": "merchant",
+      "note": "The business retains product-level customer support."
+    },
+    {
+      "area": "Data deletion response",
+      "owner": "shared",
+      "note": "Stripe can cancel subscriptions and delete related Stripe objects after a qualifying buyer request."
+    }
   ],
-  "strengths": ["Small integration change for eligible Stripe Checkout users", "Transaction-level choice between direct and MoR modes", "Familiar Stripe reporting and APIs"],
-  "limitations": ["Seller eligibility limited to documented business locations and digital-product categories", "Narrower product and integration surface than ordinary Stripe Payments", "MoR fee is additional to Payments and other applicable Stripe fees"],
-  "bestFor": ["Existing eligible Stripe Checkout businesses", "Digital-product companies testing specific markets", "Teams wanting mixed MoR and direct transactions"],
-  "avoidIf": ["You sell services, physical goods, or marketplace products", "Your business location or product category is outside documented Managed Payments eligibility"],
-  "lastReviewed": "2026-09-01",
-  "nextReview": "2026-11-30",
+  "strengths": [
+    "Small integration change for eligible Stripe Checkout users",
+    "Transaction-level choice between direct and MoR modes",
+    "Familiar Stripe reporting and APIs"
+  ],
+  "limitations": [
+    "Seller eligibility limited to documented business locations and digital-product categories",
+    "Narrower product and integration surface than ordinary Stripe Payments",
+    "MoR fee is additional to Payments and other applicable Stripe fees"
+  ],
+  "bestFor": [
+    "Existing eligible Stripe Checkout businesses",
+    "Digital-product companies testing specific markets",
+    "Teams wanting mixed MoR and direct transactions"
+  ],
+  "avoidIf": [
+    "You sell services, physical goods, or marketplace products",
+    "Your business location or product category is outside documented Managed Payments eligibility"
+  ],
+  "lastReviewed": "2026-10-01",
+  "nextReview": "2026-12-30",
   "sources": [
-    { "id": "how", "label": "How Stripe Managed Payments works", "url": "https://docs.stripe.com/payments/managed-payments/how-it-works", "reviewedOn": "2026-09-01" },
-    { "id": "pricing", "label": "Stripe pricing", "url": "https://stripe.com/pricing", "reviewedOn": "2026-09-01" },
-    { "id": "eligibility", "label": "Stripe Managed Payments eligibility", "url": "https://docs.stripe.com/payments/managed-payments/eligibility", "reviewedOn": "2026-09-01" },
-    { "id": "overview", "label": "Stripe Managed Payments overview", "url": "https://docs.stripe.com/payments/managed-payments", "reviewedOn": "2026-09-01" },
-    { "id": "changelog", "label": "Stripe Managed Payments changelog", "url": "https://docs.stripe.com/payments/managed-payments/changelog", "reviewedOn": "2026-09-01" },
-    { "id": "adaptive", "label": "Stripe Adaptive Pricing currencies and customer FX", "url": "https://docs.stripe.com/payments/currencies/localize-prices/adaptive-pricing", "reviewedOn": "2026-09-01" },
-    { "id": "managed-pricing", "label": "Stripe Managed Payments pricing", "url": "https://support.stripe.com/questions/managed-payments-pricing", "reviewedOn": "2026-09-01" }
+    {
+      "id": "how",
+      "label": "How Stripe Managed Payments works",
+      "url": "https://docs.stripe.com/payments/managed-payments/how-it-works",
+      "reviewedOn": "2026-10-01"
+    },
+    {
+      "id": "pricing",
+      "label": "Stripe pricing",
+      "url": "https://stripe.com/pricing",
+      "reviewedOn": "2026-10-01"
+    },
+    {
+      "id": "eligibility",
+      "label": "Stripe Managed Payments eligibility",
+      "url": "https://docs.stripe.com/payments/managed-payments/eligibility",
+      "reviewedOn": "2026-10-01"
+    },
+    {
+      "id": "overview",
+      "label": "Stripe Managed Payments overview",
+      "url": "https://docs.stripe.com/payments/managed-payments",
+      "reviewedOn": "2026-10-01"
+    },
+    {
+      "id": "changelog",
+      "label": "Stripe Managed Payments changelog",
+      "url": "https://docs.stripe.com/payments/managed-payments/changelog",
+      "reviewedOn": "2026-10-01"
+    },
+    {
+      "id": "adaptive",
+      "label": "Stripe Adaptive Pricing currencies and customer FX",
+      "url": "https://docs.stripe.com/payments/currencies/localize-prices/adaptive-pricing",
+      "reviewedOn": "2026-10-01"
+    },
+    {
+      "id": "managed-pricing",
+      "label": "Stripe Managed Payments pricing",
+      "url": "https://support.stripe.com/questions/managed-payments-pricing",
+      "reviewedOn": "2026-10-01"
+    }
   ]
 }

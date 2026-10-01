@@ -20,28 +20,28 @@
     ]
   },
   "currencySupport": {
-    "presentment": "Sellers choose a display currency; eligible one-time card purchases can be localized into the buyer's currency, while other transactions remain USD.",
-    "customerCharge": "Eligible one-time card buyers are charged the local amount shown. Unsupported local-currency sales, memberships, PayPal, and some connected-account flows can be charged in USD.",
+    "presentment": "Sellers choose a display currency; as of 2026-09-03 buyers can pay in local currency across 19 currencies for eligible one-time card purchases, while other transactions remain USD.",
+    "customerCharge": "Eligible one-time card buyers can be charged in their local currency (19 currencies documented). Unsupported local-currency sales, memberships, PayPal, and some connected-account flows can be charged in USD.",
     "settlement": "Bank payouts are made in the single local currency assigned to the seller's country; PayPal payouts and unsupported bank countries use USD.",
     "buyerFx": "Gumroad uses a mid-market conversion for supported local charges; a buyer's card issuer may still add an international-purchase fee.",
     "merchantFx": "Bank-payout conversion uses the rate at the time of sale, with no separately published Gumroad FX percentage; PayPal or Stripe Connect can apply their own conversion rules.",
-    "moneyPath": "local or USD charge \u2192 USD reporting \u2192 seller-country payout currency",
+    "moneyPath": "local or USD charge → USD reporting → seller-country payout currency",
     "marketExamples": [
       {
         "market": "us",
-        "path": "USD charge \u2192 USD reporting \u2192 USD payout",
+        "path": "USD charge → USD reporting → USD payout",
         "conversions": "0",
         "cost": "A US seller receiving USD follows a matched-currency route; card, platform, and payout fees are separate."
       },
       {
         "market": "eu",
-        "path": "EUR charge \u2192 USD reporting \u2192 EUR payout",
+        "path": "EUR charge → USD reporting → EUR payout",
         "conversions": "2",
         "cost": "The local charge is reported in USD and converted back for payout. Gumroad does not publish a separate universal FX percentage."
       },
       {
         "market": "other",
-        "path": "CHF charge \u2192 USD reporting \u2192 CHF payout",
+        "path": "CHF charge → USD reporting → CHF payout",
         "conversions": "2",
         "cost": "The local charge is reported in USD and converted back for payout. Gumroad does not publish a separate universal FX percentage."
       }
@@ -102,32 +102,38 @@
     "You need advanced subscription lifecycle APIs",
     "Precise low-cost processing is the primary constraint"
   ],
-  "lastReviewed": "2026-09-01",
-  "nextReview": "2026-09-29",
+  "lastReviewed": "2026-10-01",
+  "nextReview": "2026-12-30",
   "sources": [
     {
       "id": "pricing",
       "label": "Gumroad pricing",
       "url": "https://gumroad.com/pricing",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "fees",
       "label": "Gumroad fees help article",
       "url": "https://gumroad.com/help/article/66-gumroads-fees",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "currencies",
       "label": "Gumroad currency behavior",
       "url": "https://gumroad.com/help/article/46-what-currency-does-gumroad-use",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
     },
     {
       "id": "payouts",
       "label": "Gumroad payout currencies",
       "url": "https://gumroad.com/help/article/13-getting-paid.html",
-      "reviewedOn": "2026-09-01"
+      "reviewedOn": "2026-10-01"
+    },
+    {
+      "id": "local-currency",
+      "label": "Gumroad local-currency buyer payments",
+      "url": "https://gumroad.com/blog/p/buyers-can-now-pay-in-their-own-currency",
+      "reviewedOn": "2026-10-01"
     }
   ]
 }
