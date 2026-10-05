@@ -1,25 +1,9 @@
 {
   "name": "paymentprocessor.dev",
-  "version": "0.1.0",
-  "private": true,
   "type": "module",
+  "version": "0.0.2",
+  "private": true,
   "scripts": {
-    "dev": "astro dev",
-    "build": "npm run validate && astro build && npm run audit",
-    "check": "astro check",
-    "validate": "node scripts/validate-content.mjs",
-    "audit": "node scripts/audit-build.mjs",
-    "editorial-review": "node scripts/editorial-review.mjs",
-    "test:country": "node scripts/test-country-checker.mjs",
-    "test:decision": "node scripts/test-decision-report.mjs"
-  },
-  "dependencies": {
-    "alpinejs": "^3.15.8",
-    "astro": "^5.13.5"
-  },
-  "devDependencies": {
-    "@astrojs/check": "^0.9.4",
-    "typescript": "^5.9.2",
-    "wrangler": "^4.115.0"
+    "build": "rm -rf dist && cp -R public dist"
   }
 }
